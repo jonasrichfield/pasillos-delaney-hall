@@ -1135,7 +1135,9 @@ function renderZoneList(){
 }
 function showMap(){
   const isSvg=view==="svg";
-  LANGS.forEach(l=>{$(`svg-${l}`).hidden=!isSvg||lang!==l;});
+  // NOTE: the hidden *property* does not reflect to the attribute on SVG elements
+  // in browsers, so .hidden= on an <svg> silently does nothing. Use attributes.
+  LANGS.forEach(l=>{const s=$(`svg-${l}`);if(!isSvg||lang!==l){s.setAttribute("hidden","");}else{s.removeAttribute("hidden");}});
   $("photolink").hidden=isSvg;
   $("photocap").hidden=isSvg;
   $("mapwrap").classList.toggle("photoview",!isSvg);
