@@ -21,15 +21,14 @@ grounded in the detainee's own words for each room and in published reporting
 about detention conditions, with one source cited at the end of each story.
 They are not any real person's account, and the names in them are invented.
 
-The facility is presumed to be Delaney Hall in Newark, New Jersey — that has
-not been confirmed. The detainee's name is never used on this site. The room
-images are AI-generated illustrations based on the detainee's descriptions,
-not photographs of the facility.
+The facility is Delaney Hall in Newark, New Jersey — confirmed by Jonas, who
+received the map from a detainee there. The detainee's name is never used on
+this site. The room images are AI-generated illustrations based on the
+detainee's descriptions, not photographs of the facility.
 
 ## Before launch
 
 - Confirm the detainee is OK with the map being published.
-- Confirm the facility is Delaney Hall, Newark.
 - Re-verify every source link before sharing the site publicly.
 - Confirm no story character shares a name with a real person named in the
   cited reporting.
